@@ -6,7 +6,7 @@ React 19 + Vite 7 single-page app in plain JavaScript (no TypeScript), no router
 
 The README states the app **intentionally has a bug, poor UI, and messy code** so the course can fix them. Known defects are not accidents — confirm before "repairing" them:
 
-- Amounts are stored as strings, so `.reduce((sum, t) => sum + t.amount, 0)` concatenates instead of adding (wrong totals/balance).
+- Amounts are numbers now (fixed); keep them numeric — `reduce((sum, t) => sum + t.amount, 0)` silently concatenates strings into `"05000..."`.
 - "Freelance Work" is recorded as an expense.
 - There is no delete button; `.delete-btn` in `App.css` is dead CSS.
 - Filters are combined correctly, but nothing is persisted.
